@@ -1,7 +1,7 @@
 {
   "name": "Eserciziario di Chimica",
   "short_name": "Chimica",
-  "description": "10.000 esercizi e 100 simulazioni d'esame di Chimica (Politecnico di Torino)",
+  "description": "Esercizi, simulazioni d'esame e teoria di Chimica per il primo e il secondo itinere (Politecnico di Torino)",
   "lang": "it",
   "start_url": "./",
   "scope": "./",
@@ -9,8 +9,21 @@
   "background_color": "#eef2f5",
   "theme_color": "#0f5f7a",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
